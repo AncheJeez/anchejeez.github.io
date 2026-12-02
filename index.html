@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#21143b" />
+    <meta
+      name="description"
+      content="Una pequeña sorpresa de cumpleaños para alguien muy especial."
+    />
+    <title>✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="birthday-card">
+      <div class="eyebrow"><span aria-hidden="true">✦</span> UN DÍA SOLO TUYO <span aria-hidden="true">✦</span></div>
+      <h1 id="birthday-title">Hoy el universo<br /><span>brilla un poquito más</span></h1>
+      <p class="intro">
+        Soy fan de mirar las estrellas, y de mirarte a ti.💜
+      </p>
+
+      <section class="celebration" aria-label="Sorpresa de cumpleaños">
+        <img
+          class="birthday-gif"
+          src="./images/cake-dogs.gif"
+          alt="Perritos celebrando un cumpleaños con un pastel"
+        />
+        <button id="surprise-button" class="surprise-button" type="button">
+          <span id="button-label">Preparando fuegos artificiales...</span>
+        </button>
+      </section>
+
+      <p id="progress" class="progress" aria-live="polite">
+        <span id="click-count">0</span> de 10 cohetes
+      </p>
+      <p id="hint" class="hint">Un clic, un deseo. Sigue hasta que el cielo se llene.</p>
+      <p class="signature">I love you more than pizza 🍕</p>
+      <p class="signature"><span aria-hidden="true">∞ - 1</span></p>
+    </main>
+    <div id="falling-stars" class="falling-stars"></div>
+    <div id="fireworks" class="fireworks" aria-hidden="true"></div>
+  </body>
+</html>
